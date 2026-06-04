@@ -1,0 +1,12 @@
+.gitignore
+*.class
+*.jar
+*.log
+bin/
+.DS_Store
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
